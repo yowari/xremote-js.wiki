@@ -1,5 +1,3 @@
-# Authentication
-
 In order to do Xbox API calls, you need to have an authentication token. *xbox.com* stores the token in the cookies.
 
 Follow the instructions bellow to retrieve and grab that token:
